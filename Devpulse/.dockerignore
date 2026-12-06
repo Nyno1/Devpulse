@@ -1,0 +1,12 @@
+.git
+.venv
+venv
+.env
+.env.*
+tests
+requirements-dev.txt
+.pytest_cache
+.idea
+.vscode
+__pycache__
+*.pyc

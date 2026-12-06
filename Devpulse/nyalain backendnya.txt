@@ -1,0 +1,29 @@
+nyalain backendnya:
+
+python -m uvicorn app.main:app --reload --port 8000
+python -m celery -A app.worker.celery_app worker --pool=solo --loglevel=info
+python -m celery -A app.worker.celery_app beat --loglevel=info
+
+
+
+username dan passwordnya:
+
+{"email":"akram@example.com","password":"rahasia123"}
+
+
+note: JANGAN LUPA ENV NYA DI NYALAIN NTAR GA BISA JALAN
+
+Email dan Password lu:
+
+Email:nashatakram93@gmail.com
+pass: akramadmin123
+
+
+token:
+
+$token = (Invoke-RestMethod -Method Post "http://localhost:8000/api/v1/auth/login" -ContentType "application/json" -Body '{"email":"akram@example.com","password":"rahasia123"}').access_token
+
+$token
+
+
+di console web isi: localStorage.setItem("devpulse.token", "TEMPEL_TOKEN")

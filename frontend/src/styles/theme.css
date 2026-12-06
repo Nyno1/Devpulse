@@ -1,0 +1,55 @@
+:root {
+  color-scheme: light;
+
+  /* Warna dasar: hitam, putih, dan abu-abu hangat */
+  --color-bg: #f7f7f5;
+  --color-surface: #ffffff;
+  --color-surface-soft: #fafaf8;
+  --color-surface-raised: #f1f1ee;
+  --color-active-bg: #eeeeeb;
+
+  --color-border: #e7e7e3;
+  --color-border-strong: #d5d5d0;
+
+  --color-text-strong: #141413;
+  --color-text: #3b3b37;
+  --color-muted: #6f6f69;
+
+  --color-accent: #171716;
+  --color-accent-hover: #2d2d2a;
+  --color-accent-text: #ffffff;
+  --color-focus-ring: rgba(23, 23, 22, 0.12);
+
+  --color-up: #1d1d1b;
+  --color-up-bg: #f0f0ed;
+  --color-down: #171716;
+  --color-down-bg: #171716;
+  --color-down-border: #171716;
+  --color-warn: #8f8f88;
+
+  --chart-up: #1d1d1b;
+  --chart-warn: #a5a59f;
+  --chart-down: #e4e4df;
+  --chart-empty: #efefeb;
+
+  --shadow-xs: 0 1px 2px rgba(20, 20, 19, 0.04);
+  --shadow-sm: 0 2px 10px rgba(20, 20, 19, 0.05);
+  --shadow-md: 0 20px 50px rgba(20, 20, 19, 0.14);
+
+  --radius-sm: 6px;
+  --radius-md: 9px;
+  --radius-lg: 14px;
+  --radius-xl: 20px;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+
+  --font-sans: Roboto, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --content-max: 1180px;
+  --transition: 150ms ease;
+}
